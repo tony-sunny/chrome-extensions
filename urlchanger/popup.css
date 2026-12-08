@@ -1,0 +1,85 @@
+body {
+  font-family: system-ui, sans-serif;
+  width: 400px;
+  padding: 12px;
+  margin: 0;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+#redirect-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+#redirect-form input {
+  flex: 1 1 100%;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+#redirect-form button {
+  flex: 1;
+  padding: 6px;
+  cursor: pointer;
+}
+
+#redirect-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+#redirect-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.redirect-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+  font-size: 12px;
+}
+
+#redirect-list li.paused .redirect-text {
+  color: #999;
+  text-decoration: line-through;
+}
+
+#redirect-list li.paused .redirect-text::before {
+  content: "⏸ ";
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 2px;
+}
+
+.redirect-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.redirect-actions button {
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.empty-state {
+  color: #888;
+  font-size: 12px;
+  text-align: center;
+  padding: 12px 0;
+}

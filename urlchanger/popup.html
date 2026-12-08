@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>URL Redirector</h1>
+
+  <form id="redirect-form">
+    <input type="text" id="from-input" placeholder="From (e.g. www.reddit.com)" required />
+    <input type="text" id="to-input" placeholder="To (e.g. old.reddit.com)" required />
+    <button type="submit" id="submit-btn">Add</button>
+    <button type="button" id="cancel-btn" hidden>Cancel</button>
+  </form>
+
+  <ul id="redirect-list"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>
